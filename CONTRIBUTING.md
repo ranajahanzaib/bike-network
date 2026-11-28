@@ -1,46 +1,44 @@
-## Contributing
+# Contributing to Bike Network Atlas
 
-We welcome contributions of all kinds to improve this project! Here's how you can get involved:
+Thank you for your interest in contributing to **Bike Network Atlas**! We welcome contributions from transportation researchers, data scientists, software engineers, and urban mobility enthusiasts.
 
-1. **Fork the Repository**: Start by forking the repository to your GitHub account.
+## How to Contribute
 
-2. **Clone Your Fork**: Clone the forked repository to your local machine:
-
+1. **Fork the Repository**: Fork the repository to your GitHub account.
+2. **Clone Your Fork**:
    ```bash
-   git clone <repo_url>
-   cd repo_dir
+   git clone https://github.com/<your-username>/bike-network.git
+   cd bike-network
    ```
-
-3. **Create a Branch**: Create a new branch for your feature or bug fix:
-
+3. **Set Up the Development Environment**:
    ```bash
-   git checkout -b feature-name
+   make setup
+   make quickstart
    ```
-
-4. **Make Changes**: Make your changes to the codebase. Be sure to follow existing code style and conventions.
-
-5. **Commit Changes**: Commit your changes with a clear and descriptive message:
-
+4. **Create a Feature Branch**:
    ```bash
-   git commit -m "Add detailed description of the changes"
+   git checkout -b feature/your-feature-name
    ```
-
-6. **Push Changes**: Push your changes to your fork:
-
+5. **Implement Changes & Tests**:
+   - Write clear, typed, and documented code.
+   - Add unit tests under `tests/unit/` or integration tests under `tests/integration/`.
+6. **Verify Standards**:
    ```bash
-   git push origin feature-name
+   make test
+   make lint
+   make build
    ```
+7. **Submit a Pull Request**: Push changes to your fork and open a pull request against `main`. Provide a concise description of the motivation and analytical methodology.
 
-7. **Submit a Pull Request**: Open a pull request from your branch to the main repository's branch. Include a detailed description of your changes and the problem they solve.
+## Code Standards
 
-8. **Review and Feedback**: Participate in the review process. Make any requested changes, and your contribution will be merged!
+- **Python**: Formatted and linted with `ruff` (target Python 3.12).
+- **TypeScript**: Strict typing with no `any` where typed interfaces exist.
+- **Scientific Integrity**:
+  - Distinguish completed rider flow pressure from physical dock availability.
+  - Never commit credentials, API keys, or raw massive datasets to Git.
+  - Document assumptions, units, and limitations for any derived metrics.
 
-### Guidelines
+## Reporting Issues
 
-- Ensure your code follows the existing style and conventions.
-- Include tests for any new functionality or bug fixes.
-- Write clear, concise commit messages and pull request descriptions.
-
-### Issues
-
-Feel free to report bugs or suggest enhancements by creating an issue. Be sure to include detailed information about the problem and, if possible, steps to reproduce it.
+Please report bugs or submit feature requests through [GitHub Issues](https://github.com/ranajahanzaib/bike-network/issues). Include steps to reproduce, sample queries, and relevant environmental details.
