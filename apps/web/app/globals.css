@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg-primary: #080c12;
+  --color-bg-elevated: #101720;
+  --color-bg-secondary: #151e29;
+  --color-border-subtle: #25313e;
+  --color-txt-primary: #edf3f8;
+  --color-txt-secondary: #94a3b8;
+}
+
+body {
+  background-color: #080c12;
+  color: #edf3f8;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbars for data panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080c12;
+}
+::-webkit-scrollbar-thumb {
+  background: #25313e;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #38bdf8;
+}
+
+/* High-contrast scientific tabular numerals */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
