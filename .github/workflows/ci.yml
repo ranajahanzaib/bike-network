@@ -24,6 +24,8 @@ jobs:
           uv pip install -e ".[dev]"
       - name: Run Ruff Lint
         run: .venv/bin/ruff check python apps tests
+      - name: Generate demo database
+        run: .venv/bin/python -m bike_network.cli.main quickstart --num-days 14 --trips-per-day 2500
       - name: Run Pytest
         run: .venv/bin/pytest tests -v
 
